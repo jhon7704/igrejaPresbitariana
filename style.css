@@ -78,6 +78,31 @@ h2 { margin-bottom:20px; }
     width: 100%;
 }
 
+/* Plano de fundo com a imagem da Igreja Presbiteriana */
+.bg-igreja {
+    background-image: url("https://1.bp.blogspot.com/-DmHJObQpGko/UDjbFZQLOMI/AAAAAAAAAb8/wK1hWzFYD0Y/s1600/logoipb.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.voltar-btn {
+    display: inline-block;
+    background-color: #357ABD;
+    color: white;
+    padding: 10px 18px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.voltar-btn:hover {
+    background-color: #245f95;
+}
+
+
 /* Ajuste de formulários */
 .forms { flex-direction: row; justify-content: space-between; }
 .form-card { flex: 1; margin: 10px; }
